@@ -1,4 +1,3 @@
-```gitignore
 # Build files
 build/
 
@@ -7,10 +6,6 @@ CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
-
-# Executables
-server
-client
 
 # VS Code
 .vscode/
@@ -21,4 +16,4 @@ chat_history.txt
 # Temporary files
 *.o
 *.out
-```
+*.exe
